@@ -81,6 +81,7 @@ Free, read-only command-line tools (Python, no wallet, no trading):
 - [solana-rugcheck-toolkit](https://github.com/lovgolf/solana-rugcheck-toolkit) - Scam-sign scorer: linked wallets, creator stake, holders, wash trading, plus the safety checks above.
 - [liquidity-volume-check](https://github.com/lovgolf/liquidity-volume-check) - Volume vs liquidity with a wash-volume warning, from DexScreener.
 - [trading-repo-safety-scanner](https://github.com/lovgolf/trading-repo-safety-scanner) - Scans a trading-bot repo for key-stealing code without running it.
+- [solana-copytrade-wallet-grader](https://github.com/lovgolf/solana-copytrade-wallet-grader) - Grades a Solana wallet before you copy it: realized PnL, win rate and sample size, a copy-delay test, fee and slippage drag, and whether the profit is one lucky trade. *Limits: past trades only; the late-entry test is an estimate unless market prices are available.*
 
 ## Before you run any "free trading bot"
 
