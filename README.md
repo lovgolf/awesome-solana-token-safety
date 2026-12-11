@@ -36,6 +36,7 @@ because each one misses things. Nothing on this list is financial advice, and no
 - [SolSniffer](https://www.solsniffer.com) - Automated audit score with authority, liquidity and holder checks. *Limits: a single score hides detail; read the individual checks.*
 - [De.Fi Scanner](https://de.fi/scanner) - Multi-chain token and contract scanner, including Solana. *Limits: generic checks; Solana coverage is narrower than its EVM coverage.*
 - [GMGN](https://gmgn.ai) - Memecoin dashboard showing dev holdings, insider/sniper share, top-10 share and burn status. *Limits: built for fast trading, so it pushes you to act quickly; labels are heuristics.*
+- [Capo Research Labs Rug Checker](https://capo-playbook.github.io/capo/check/) - Free web checker, also on Telegram as @CapoResearchLabsBOT: mint and freeze authority, Token-2022 extensions, top holders, creator wallet, pool age, liquidity, LP burned or locked, and a read-only sell quote. *Limits: automated read of public on-chain and market data at the moment you check; it cannot show a token is safe and does not cover off-chain or social red flags. Not financial advice.*
 
 ## Explorers
 
