@@ -36,6 +36,7 @@ because each one misses things. Nothing on this list is financial advice, and no
 - [SolSniffer](https://www.solsniffer.com) - Automated audit score with authority, liquidity and holder checks. *Limits: a single score hides detail; read the individual checks.*
 - [De.Fi Scanner](https://de.fi/scanner) - Multi-chain token and contract scanner, including Solana. *Limits: generic checks; Solana coverage is narrower than its EVM coverage.*
 - [GMGN](https://gmgn.ai) - Memecoin dashboard showing dev holdings, insider/sniper share, top-10 share and burn status. *Limits: built for fast trading, so it pushes you to act quickly; labels are heuristics.*
+- [AutoCat](https://autocatsol.com/scan/) - Free, no sign-up risk panel for one mint: 0-100 score and S-F grade, mint and freeze authority, LP locked share, top holders, bundle and sniper share, dev sell radar, from RugCheck and the public RPC. A read-only CLI reads the same checks in a terminal (`npx -y github:ij8055563-wq/Autocat-mec`). *Limits: automated score; can lag on brand-new tokens; holder clusters come from public RPC data, so wallets funded through an exchange can look like a cluster.*
 
 ## Explorers
 
