@@ -2,6 +2,8 @@
 
 # Awesome Solana Token Safety [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 > Free checks to run **before** you buy a Solana token, what each one actually shows, and where it falls short.
 
 No tool here can tell you a token is safe. They can show you facts that make some tokens clearly unsafe. Use several,
@@ -94,6 +96,12 @@ Free, read-only command-line tools (Python, no wallet, no trading):
 
 Suggestions welcome through issues or pull requests. Each entry needs: a free tool, what it shows, and an honest limit.
 No paid placements, referral links or trading signals.
+
+## Limits of this list
+
+- It is curated by hand and not checked live, so a tool or link may have changed or gone offline.
+- A listed tool can show warning signs, but none of them can prove a token is safe.
+- No entry is a recommendation to buy or sell anything.
 
 ## Disclaimer
 
