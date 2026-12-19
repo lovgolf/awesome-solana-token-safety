@@ -39,6 +39,8 @@ because each one misses things. Nothing on this list is financial advice, and no
 - [De.Fi Scanner](https://de.fi/scanner) - Multi-chain token and contract scanner, including Solana. *Limits: generic checks; Solana coverage is narrower than its EVM coverage.*
 - [GMGN](https://gmgn.ai) - Memecoin dashboard showing dev holdings, insider/sniper share, top-10 share and burn status. *Limits: built for fast trading, so it pushes you to act quickly; labels are heuristics.*
 
+- [Lanova AlphaPulse](https://lanovacrypto.com/check/) - Free new-coin safety scanner giving PASS / VETOED / NOT CHECKED verdicts. A verdict is safety information only, not proof a token is safe.
+
 ## Explorers
 
 - [Solscan](https://solscan.io) - Token page shows supply, mint/freeze authority, holders and every transfer. *Limits: raw data only; you have to interpret it.*
