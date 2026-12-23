@@ -72,6 +72,7 @@ Token-2022 tokens can carry features a normal SPL token can't. Read what they do
 
 - [RugCheck API](https://api.rugcheck.xyz/swagger/index.html) - Free token reports (`/v1/tokens/{mint}/report`), no key for basic use. *Limits: rate-limited; format can change.*
 - [DexScreener API](https://docs.dexscreener.com/api/reference) - Free pair and token data, no key. *Limits: rate-limited; max 30 pairs per token lookup.*
+- [LASIIMOV Rug Check API](https://lasiimov.com/developers) - Free 0-100 rug-risk score with the reasons behind it: pool size vs market cap, share of sells, coin age, mint/freeze authority and top-10 holders. No key; also covers Base, BNB Chain and Ethereum. *Limits: a heuristic score; top-10 can include pools and exchanges; run by a trading site.*
 - [Jupiter Tokens API](https://developers.jup.ag/docs/tokens) - Token metadata, verification and organic-score data. *Limits: some endpoints need a free key.*
 - [Helius docs](https://www.helius.dev/docs) - RPC and enhanced APIs with a free tier. *Limits: account and key needed.*
 
